@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Transcriber</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>What would you like to <span>transcribe?</span></h1>
+    <p>Paste a video link and get a transcript instantly.</p>
+
+    <div class="input-box">
+        <input type="text" id="url" placeholder="Paste Instagram link...">
+        <button id="btn">Get Transcript</button>
+    </div>
+
+    <!-- Loader -->
+    <div id="loader">⏳ Processing...</div>
+
+    <!-- Steps -->
+    <div class="steps">
+        <div class="step" id="step1">⬇️ Downloading video</div>
+        <div class="step" id="step2">🎧 Extracting audio</div>
+        <div class="step" id="step3">🧠 Transcribing</div>
+    </div>
+
+    <!-- Result -->
+    <div class="result" id="result"></div>
+</div>
+
+<!-- JS -->
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+
+</body>
+</html>
